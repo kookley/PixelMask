@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">PixelMask</string>
+    <string name="app_name">像素面具</string>
     <string name="app_subtitle">SYSTEM READY // 离线打码隔离盾</string>
     <string name="btn_select_photo">选择照片</string>
     <string name="secure_engine_footer">🔒 SECURE ENGINE // 所有AI处理纯本地隔离运行</string>
