@@ -1,3 +1,34 @@
 <resources>
     <string name="app_name">PixelMask</string>
+    <string name="app_subtitle">SYSTEM READY // 离线打码隔离盾</string>
+    <string name="btn_select_photo">选择照片</string>
+    <string name="secure_engine_footer">🔒 SECURE ENGINE // 所有AI处理纯本地隔离运行</string>
+    <string name="loading_detecting">正在智能识别隐私区域...</string>
+    <string name="title_editor">CONTROL // 编辑打码</string>
+    <string name="cd_back">返回</string>
+    <string name="cd_save">保存</string>
+    <string name="cd_preview">打码预览</string>
+    <string name="zoom_hint_pill">⚠️ 双指捏合可缩放移动，双击一键复位</string>
+    <string name="label_edit_tools">SYSTEM // 编辑工具</string>
+    <string name="mode_auto">智能检测</string>
+    <string name="mode_brush">画笔涂抹</string>
+    <string name="mode_rect">矩形选区</string>
+    <string name="label_detect_types">识别类型</string>
+    <string name="detect_face_fmt">人脸 (%1$d)</string>
+    <string name="detect_text_fmt">文字 (%1$d)</string>
+    <string name="hint_brush_draw">👆 拖拽涂抹开始打码</string>
+    <string name="btn_undo">撤销</string>
+    <string name="btn_clear">清空</string>
+    <string name="hint_rect_draw">📐 拖拽拉框开始打码</string>
+    <string name="label_fx_effects">FX // 打码效果</string>
+    <string name="mode_mosaic">马赛克</string>
+    <string name="mode_blur">模糊</string>
+    <string name="label_strength">STRENGTH // 打码强度</string>
+    <string name="btn_retry">重新开始</string>
+
+    <!-- ViewModel Strings -->
+    <string name="toast_saved_success">已保存到相册 📸</string>
+    <string name="toast_save_failed">保存失败: %1$s</string>
+    <string name="toast_detect_failed">检测失败: %1$s</string>
+    <string name="error_read_bitmap_failed">无法读取图片</string>
 </resources>

@@ -76,7 +76,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
                 val bitmap = withContext(Dispatchers.IO) {
                     context.contentResolver.openInputStream(uri)?.use { stream ->
                         BitmapFactory.decodeStream(stream)
-                    } ?: throw IllegalStateException("无法读取图片")
+                    } ?: throw IllegalStateException(context.getString(R.string.error_read_bitmap_failed))
                 }
 
                 originalBitmap = bitmap
@@ -94,7 +94,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
 
                 reprocess()
             } catch (e: Exception) {
-                _uiState.value = UiState.Error("检测失败: ${e.message}")
+                _uiState.value = UiState.Error(context.getString(R.string.toast_detect_failed, e.message ?: ""))
             }
         }
     }
@@ -196,9 +196,9 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
                         state.processedBitmap.compress(Bitmap.CompressFormat.JPEG, 95, out)
                     }
                 }
-                _saveEvent.emit("已保存到相册 📸")
+                _saveEvent.emit(context.getString(R.string.toast_saved_success))
             } catch (e: Exception) {
-                _saveEvent.emit("保存失败: ${e.message}")
+                _saveEvent.emit(context.getString(R.string.toast_save_failed, e.message ?: ""))
             }
         }
     }

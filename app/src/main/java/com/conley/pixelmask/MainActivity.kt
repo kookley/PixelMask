@@ -90,6 +90,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.viewmodel.compose.viewModel
+import androidx.compose.ui.res.stringResource
 import androidx.compose.material.icons.filled.AutoAwesome
 import androidx.compose.material.icons.filled.Brush
 import androidx.compose.material.icons.filled.CropFree
@@ -354,7 +355,7 @@ fun IdlePage(vm: MainViewModel) {
             Spacer(modifier = Modifier.height(10.dp))
 
             Text(
-                text = "SYSTEM READY // 离线打码隔离盾",
+                text = stringResource(R.string.app_subtitle),
                 fontSize = 13.sp,
                 color = AccentAlt.copy(alpha = 0.8f),
                 textAlign = TextAlign.Center,
@@ -387,14 +388,14 @@ fun IdlePage(vm: MainViewModel) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Icon(Icons.Default.PhotoLibrary, contentDescription = null, tint = Color.White)
                     Spacer(modifier = Modifier.width(12.dp))
-                    Text("选择照片", fontSize = 16.sp, fontWeight = FontWeight.Black, color = Color.White)
+                    Text(stringResource(R.string.btn_select_photo), fontSize = 16.sp, fontWeight = FontWeight.Black, color = Color.White)
                 }
             }
 
             Spacer(modifier = Modifier.height(32.dp))
 
             Text(
-                text = "🔒 SECURE ENGINE // 所有AI处理纯本地隔离运行",
+                text = stringResource(R.string.secure_engine_footer),
                 fontSize = 11.sp,
                 color = OnSurface.copy(alpha = 0.35f),
                 textAlign = TextAlign.Center
@@ -419,7 +420,7 @@ fun LoadingPage() {
                 modifier = Modifier.size(56.dp)
             )
             Spacer(modifier = Modifier.height(20.dp))
-            Text("正在智能识别隐私区域...", color = Color.White.copy(alpha = 0.7f))
+            Text(stringResource(R.string.loading_detecting), color = Color.White.copy(alpha = 0.7f))
         }
     }
 }
@@ -488,7 +489,7 @@ fun EditorPage(
                 TopAppBar(
                     title = {
                         Text(
-                            "CONTROL // 编辑打码",
+                            stringResource(R.string.title_editor),
                             fontWeight = FontWeight.Bold,
                             fontSize = 16.sp,
                             color = Color.White
@@ -496,7 +497,7 @@ fun EditorPage(
                     },
                     navigationIcon = {
                         IconButton(onClick = onBack) {
-                            Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "返回")
+                            Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = stringResource(R.string.cd_back))
                         }
                     },
                     colors = TopAppBarDefaults.topAppBarColors(
@@ -516,7 +517,7 @@ fun EditorPage(
                         .padding(bottom = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding())
                         .border(1.5.dp, Color(0xFFFFD700), CutCornerShape(8.dp))
                 ) {
-                    Icon(Icons.Default.Save, contentDescription = "保存")
+                    Icon(Icons.Default.Save, contentDescription = stringResource(R.string.cd_save))
                 }
             }
         ) { padding ->
@@ -707,7 +708,7 @@ fun EditorPage(
                 ) {
                     Image(
                         bitmap = state.processedBitmap.asImageBitmap(),
-                        contentDescription = "打码预览",
+                        contentDescription = stringResource(R.string.cd_preview),
                         modifier = Modifier
                             .fillMaxSize()
                             .graphicsLayer {
@@ -810,7 +811,7 @@ fun EditorPage(
                                 .padding(horizontal = 14.dp, vertical = 6.dp)
                         ) {
                             Text(
-                                text = "⚠️ 双指捏合可缩放移动，双击一键复位",
+                                text = stringResource(R.string.zoom_hint_pill),
                                 color = Color(0xFFFFD700),
                                 fontSize = 11.sp,
                                 fontWeight = FontWeight.Bold,
@@ -877,7 +878,7 @@ fun ControlPanel(
             .padding(bottom = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding())
     ) {
         Text(
-            text = "SYSTEM // 编辑工具",
+            text = stringResource(R.string.label_edit_tools),
             color = Color.White.copy(alpha = 0.5f),
             fontSize = 11.sp,
             fontWeight = FontWeight.Bold
@@ -889,7 +890,7 @@ fun ControlPanel(
         ) {
             Box(modifier = Modifier.weight(1f)) {
                 ModeCardMini(
-                    label = "智能检测",
+                    label = stringResource(R.string.mode_auto),
                     icon = Icons.Default.Shield,
                     selected = activeEditMode == EditMode.AUTO,
                     onClick = { onEditModeChange(EditMode.AUTO) }
@@ -897,7 +898,7 @@ fun ControlPanel(
             }
             Box(modifier = Modifier.weight(1f)) {
                 ModeCardMini(
-                    label = "画笔涂抹",
+                    label = stringResource(R.string.mode_brush),
                     icon = Icons.Default.Brush,
                     selected = activeEditMode == EditMode.BRUSH,
                     onClick = { onEditModeChange(EditMode.BRUSH) }
@@ -905,7 +906,7 @@ fun ControlPanel(
             }
             Box(modifier = Modifier.weight(1f)) {
                 ModeCardMini(
-                    label = "矩形选区",
+                    label = stringResource(R.string.mode_rect),
                     icon = Icons.Default.CropFree,
                     selected = activeEditMode == EditMode.RECT,
                     onClick = { onEditModeChange(EditMode.RECT) }
@@ -923,7 +924,7 @@ fun ControlPanel(
                 EditMode.AUTO -> {
                     Column {
                         Text(
-                            text = "识别类型",
+                            text = stringResource(R.string.label_detect_types),
                             color = Color.White.copy(alpha = 0.5f),
                             fontSize = 11.sp,
                             fontWeight = FontWeight.Bold
@@ -931,13 +932,13 @@ fun ControlPanel(
                         Spacer(modifier = Modifier.height(8.dp))
                         Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                             DetectChip(
-                                label = "人脸 ($faceCount)",
+                                label = stringResource(R.string.detect_face_fmt, faceCount),
                                 icon = Icons.Default.Face,
                                 selected = faceEnabled,
                                 onClick = onToggleFace
                             )
                             DetectChip(
-                                label = "文字 ($textCount)",
+                                label = stringResource(R.string.detect_text_fmt, textCount),
                                 icon = Icons.Default.TextFields,
                                 selected = textEnabled,
                                 onClick = onToggleText
@@ -952,7 +953,7 @@ fun ControlPanel(
                         horizontalArrangement = Arrangement.SpaceBetween
                     ) {
                         Text(
-                            text = "👆 拖拽涂抹开始打码",
+                            text = stringResource(R.string.hint_brush_draw),
                             color = Color(0xFF00E5FF),
                             fontSize = 12.sp,
                             fontWeight = FontWeight.Bold
@@ -970,7 +971,7 @@ fun ControlPanel(
                                 ),
                                 border = androidx.compose.foundation.BorderStroke(1.dp, if (canUndo) Color(0xFFFF00FF) else Color.White.copy(alpha = 0.15f))
                             ) {
-                                Text("撤销", fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                                Text(stringResource(R.string.btn_undo), fontSize = 12.sp, fontWeight = FontWeight.Bold)
                             }
                             androidx.compose.material3.OutlinedButton(
                                 onClick = onClear,
@@ -984,7 +985,7 @@ fun ControlPanel(
                                 ),
                                 border = androidx.compose.foundation.BorderStroke(1.dp, if (canUndo) Color(0xFF00E5FF) else Color.White.copy(alpha = 0.15f))
                             ) {
-                                Text("清空", fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                                Text(stringResource(R.string.btn_clear), fontSize = 12.sp, fontWeight = FontWeight.Bold)
                             }
                         }
                     }
@@ -996,7 +997,7 @@ fun ControlPanel(
                         horizontalArrangement = Arrangement.SpaceBetween
                     ) {
                         Text(
-                            text = "📐 拖拽拉框开始打码",
+                            text = stringResource(R.string.hint_rect_draw),
                             color = Color(0xFF00E5FF),
                             fontSize = 12.sp,
                             fontWeight = FontWeight.Bold
@@ -1014,7 +1015,7 @@ fun ControlPanel(
                                 ),
                                 border = androidx.compose.foundation.BorderStroke(1.dp, if (canUndo) Color(0xFFFF00FF) else Color.White.copy(alpha = 0.15f))
                             ) {
-                                Text("撤销", fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                                Text(stringResource(R.string.btn_undo), fontSize = 12.sp, fontWeight = FontWeight.Bold)
                             }
                             androidx.compose.material3.OutlinedButton(
                                 onClick = onClear,
@@ -1028,7 +1029,7 @@ fun ControlPanel(
                                 ),
                                 border = androidx.compose.foundation.BorderStroke(1.dp, if (canUndo) Color(0xFF00E5FF) else Color.White.copy(alpha = 0.15f))
                             ) {
-                                Text("清空", fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                                Text(stringResource(R.string.btn_clear), fontSize = 12.sp, fontWeight = FontWeight.Bold)
                             }
                         }
                     }
@@ -1039,7 +1040,7 @@ fun ControlPanel(
         Spacer(modifier = Modifier.height(16.dp))
 
         Text(
-            text = "FX // 打码效果",
+            text = stringResource(R.string.label_fx_effects),
             color = Color.White.copy(alpha = 0.5f),
             fontSize = 11.sp,
             fontWeight = FontWeight.Bold
@@ -1047,13 +1048,13 @@ fun ControlPanel(
         Spacer(modifier = Modifier.height(8.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             ModeCard(
-                label = "马赛克",
+                label = stringResource(R.string.mode_mosaic),
                 icon = Icons.Default.GridOn,
                 selected = maskMode == MainViewModel.MaskMode.MOSAIC,
                 onClick = { onSwitchMode(MainViewModel.MaskMode.MOSAIC) }
             )
             ModeCard(
-                label = "模糊",
+                label = stringResource(R.string.mode_blur),
                 icon = Icons.Default.BlurOn,
                 selected = maskMode == MainViewModel.MaskMode.BLUR,
                 onClick = { onSwitchMode(MainViewModel.MaskMode.BLUR) }
@@ -1063,7 +1064,7 @@ fun ControlPanel(
         Spacer(modifier = Modifier.height(16.dp))
 
         Text(
-            text = "STRENGTH // 打码强度",
+            text = stringResource(R.string.label_strength),
             color = Color.White.copy(alpha = 0.5f),
             fontSize = 11.sp,
             fontWeight = FontWeight.Bold
@@ -1238,7 +1239,7 @@ fun ErrorPage(message: String, onRetry: () -> Unit) {
                 onClick = onRetry,
                 colors = ButtonDefaults.buttonColors(containerColor = Accent)
             ) {
-                Text("重新开始")
+                Text(stringResource(R.string.btn_retry))
             }
         }
     }

@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">PixelMask</string>
+    <string name="app_subtitle">SYSTEM READY // Offline Privacy Shield</string>
+    <string name="btn_select_photo">Select Photo</string>
+    <string name="secure_engine_footer">🔒 SECURE ENGINE // Offline Local Processing Only</string>
+    <string name="loading_detecting">Detecting sensitive regions locally...</string>
+    <string name="title_editor">CONTROL // CENSORSHIP</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_save">Save</string>
+    <string name="cd_preview">Censored Preview</string>
+    <string name="zoom_hint_pill">⚠️ Pinch to Zoom/Pan. Double Tap to Reset.</string>
+    <string name="label_edit_tools">SYSTEM // TOOLS</string>
+    <string name="mode_auto">Auto Detect</string>
+    <string name="mode_brush">Brush</string>
+    <string name="mode_rect">Rect Selection</string>
+    <string name="label_detect_types">Detection Types</string>
+    <string name="detect_face_fmt">Face (%1$d)</string>
+    <string name="detect_text_fmt">Text (%1$d)</string>
+    <string name="hint_brush_draw">👆 Drag to scrub custom mosaic</string>
+    <string name="btn_undo">Undo</string>
+    <string name="btn_clear">Clear</string>
+    <string name="hint_rect_draw">📐 Drag to frame custom mosaic</string>
+    <string name="label_fx_effects">FX // EFFECTS</string>
+    <string name="mode_mosaic">Mosaic</string>
+    <string name="mode_blur">Blur</string>
+    <string name="label_strength">STRENGTH // OPACITY</string>
+    <string name="btn_retry">Retry</string>
+
+    <!-- ViewModel Strings -->
+    <string name="toast_saved_success">Saved to gallery 📸</string>
+    <string name="toast_save_failed">Save failed: %1$s</string>
+    <string name="toast_detect_failed">Detection failed: %1$s</string>
+    <string name="error_read_bitmap_failed">Failed to read image</string>
+</resources>
