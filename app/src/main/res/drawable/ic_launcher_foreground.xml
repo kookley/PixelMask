@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Cyber Background Tech Grid Lines (Tech Atmosphere) -->
+    <path
+        android:strokeColor="#1F1A3A"
+        android:strokeWidth="0.8"
+        android:pathData="M15,0v108 M30,0v108 M45,0v108 M60,0v108 M75,0v108 M90,0v108 M0,15h108 M0,30h108 M0,45h108 M0,60h108 M0,75h108 M0,90h108"/>
+
+    <!-- Left Circuit Tech Line -->
+    <path
+        android:strokeColor="#00FFCC"
+        android:strokeWidth="1.2"
+        android:pathData="M16,35h6l6,8v16h-3"
+        android:strokeLineCap="round"/>
+    <path
+        android:fillColor="#00FFCC"
+        android:pathData="M16,35m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0"/>
+
+    <!-- Right Circuit Tech Line -->
+    <path
+        android:strokeColor="#FF0055"
+        android:strokeWidth="1.2"
+        android:pathData="M92,35h-6l-6,8v16h3"
+        android:strokeLineCap="round"/>
+    <path
+        android:fillColor="#FF0055"
+        android:pathData="M92,35m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0"/>
+
+    <!-- Cyber Clown Robot Mask Face Base (Polished Silver/White Ceramic Bevel) -->
+    <path
+        android:pathData="M34,22 H74 L84,48 L74,78 L54,88 L34,78 L24,48 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="22"
+                android:endX="54"
+                android:endY="88"
+                android:type="linear">
+                <item android:offset="0" android:color="#F0F4FA"/>
+                <item android:offset="0.5" android:color="#C3D1E0"/>
+                <item android:offset="1" android:color="#788FA6"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Face Border Highlight (Clean White Line) -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M34,22 H74 L84,48 L74,78 L54,88 L34,78 L24,48 Z"
+        android:strokeLineJoin="round"/>
+
+    <!-- Inner Face Shadow line (Adds Tech depth) -->
+    <path
+        android:strokeColor="#526478"
+        android:strokeWidth="0.8"
+        android:pathData="M36,25 H72 L80,47 L72,75 L54,84 L36,75 L28,47 Z"
+        android:strokeLineJoin="round"
+        android:alpha="0.5"/>
+
+    <!-- Left Eye Makeup: Cyber Jester Diamond (Cyan) -->
+    <path
+        android:fillColor="#00FFCC"
+        android:pathData="M43,27 L46,32 L43,37 L40,32 Z"/>
+    <path
+        android:fillColor="#00FFCC"
+        android:pathData="M43,51 L46,56 L43,61 L40,56 Z"/>
+
+    <!-- Right Eye Makeup: Cyber Jester Diamond (Neon Pink) -->
+    <path
+        android:fillColor="#FF0055"
+        android:pathData="M65,27 L68,32 L65,37 L62,32 Z"/>
+    <path
+        android:fillColor="#FF0055"
+        android:pathData="M65,51 L68,56 L65,61 L62,56 Z"/>
+
+    <!-- Left Eye: Cute Glowing LED Dot (Cyan Glow) -->
+    <path
+        android:fillColor="#00FFCC"
+        android:pathData="M 43,40 a 4,4 0 1,1 0,8 a 4,4 0 1,1 0,-8 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 43,42.2 a 1.8,1.8 0 1,1 0,3.6 a 1.8,1.8 0 1,1 0,-3.6 Z"/>
+
+    <!-- Right Eye: Cute Glowing LED Dot (Neon Pink Glow) -->
+    <path
+        android:fillColor="#FF0055"
+        android:pathData="M 65,40 a 4,4 0 1,1 0,8 a 4,4 0 1,1 0,-8 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 65,42.2 a 1.8,1.8 0 1,1 0,3.6 a 1.8,1.8 0 1,1 0,-3.6 Z"/>
+
+    <!-- Forehead Tech Diamond Accent -->
+    <path
+        android:fillColor="#FFF500"
+        android:pathData="M54,16 L57,21 L54,26 L51,21 Z"/>
+
+    <!-- Cheek Cyber Connection Socket Ports -->
+    <path
+        android:fillColor="#FFF500"
+        android:pathData="M27,52h3v3h-3z"/>
+    <path
+        android:fillColor="#FFF500"
+        android:pathData="M78,52h3v3h-3z"/>
+
+    <!-- Friendly Minimal Neon Smile Line -->
+    <path
+        android:strokeColor="#FFF500"
+        android:strokeWidth="2.5"
+        android:pathData="M46,68 Q54,73 62,68"
+        android:strokeLineCap="round"/>
+
+    <!-- Yellow Crosshair Alignment Markers (Tech style) -->
+    <path
+        android:strokeColor="#FFF500"
+        android:strokeWidth="1.2"
+        android:pathData="M54,10v4 M54,90v4 M10,54h4 M94,54h4"/>
+
+</vector>
